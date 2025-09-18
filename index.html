@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic document metadata and SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odyssey Restaurant</title>
+    <meta name="description" content="Odyssey Restaurant: fresh flavors, warm hospitality, and a menu crafted for every occasion. Join us for memorable dining.">
+    <link rel="preload" as="image" href="images/dish.jpeg">
+    <!-- Open Graph for rich link previews -->
+    <meta property="og:title" content="Odyssey Restaurant">
+    <meta property="og:description" content="Fresh flavors, warm hospitality, and a menu for every occasion.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/og-home.svg">
+    <meta property="og:image:alt" content="Odyssey Restaurant branding banner">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Odyssey Restaurant">
+    <meta name="twitter:description" content="Fresh flavors, warm hospitality, and a menu for every occasion.">
+    <meta name="twitter:image" content="images/og-home.svg">
+    <!-- Inline SVG favicon and global stylesheet -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23534B4F'/><circle cx='32' cy='32' r='20' fill='%23A3C1AD'/><circle cx='32' cy='32' r='10' fill='%23F5F5DC'/></svg>">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Structured data: Restaurant schema for better SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Odyssey Restaurant",
+      "image": [
+        "images/dish.jpeg",
+        "images/dining area.jpeg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Main Street",
+        "addressLocality": "Cityville",
+        "addressRegion": "",
+        "postalCode": "",
+        "addressCountry": "US"
+      },
+      "telephone": "+1-123-456-7890",
+      "servesCuisine": ["American", "Seafood", "Vegetarian"],
+      "openingHoursSpecification": [
+        {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"11:00","closes":"22:00"},
+        {"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday"],"opens":"12:00","closes":"23:00"},
+        {"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday"],"opens":"12:00","closes":"21:00"}
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Keyboard accessibility: allow skipping directly to main content -->
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <!-- Site header with primary navigation -->
+    <header>
+    <h1>Welcome to Odyssey Restaurant</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <main id="main-content">
+    <!-- Introductory blurb -->
+    <section class="intro">
+            <h2>Welcome!</h2>
+            <p>
+                At Odyssey Restaurant, we invite you to embark on a culinary journey. Our chefs blend local ingredients with global inspiration to create dishes that delight every palate. Whether you're here for a cozy meal or a festive gathering, Odyssey is your home for great food and memorable moments.
+            </p>
+        </section>
+        <!-- Hero section with key CTAs -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Experience the Taste of Odyssey</h2>
+                <p>Discover fresh flavors, warm hospitality, and a menu crafted for every occasion.</p>
+                <a href="menu.html" class="hero-btn hero-btn-primary">View Menu</a>
+                <a href="about.html" class="hero-btn hero-btn-secondary">About Us</a>
+            </div>
+        </section>
+        <!-- Photo Gallery Section -->
+        <section class="gallery">
+            <h2>Photo Gallery</h2>
+            <div class="gallery-grid">
+                <img src="images/dining area.jpeg" alt="Dining Area" class="gallery-img" loading="lazy" decoding="async" width="600" height="400">
+                <img src="images/dish.jpeg" alt="Signature Dish" class="gallery-img" loading="lazy" decoding="async" width="600" height="400">
+                <img src="images/dessert.jpeg" alt="Dessert" class="gallery-img" loading="lazy" decoding="async" width="600" height="400">
+                    <!-- <img src="images/chef at work.jpeg" alt="Chef at Work" class="gallery-img"> -->
+            </div>
+        </section>
+
+        <!-- Customer Testimonials Section -->
+        <section class="testimonials">
+            <h2>Customer Testimonials</h2>
+            <div class="testimonial-list">
+                <blockquote>
+                    <p>“The food was absolutely delicious and the staff made us feel right at home!”</p>
+                    <footer>- Alex M.</footer>
+                </blockquote>
+                <blockquote>
+                    <p>“Odyssey Restaurant is my go-to spot for family celebrations. Highly recommended!”</p>
+                    <footer>- Priya S.</footer>
+                </blockquote>
+                <blockquote>
+                    <p>“A wonderful dining experience with creative dishes and a cozy atmosphere.”</p>
+                    <footer>- James T.</footer>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- Opening Hours Section -->
+        <section class="hours">
+            <h2>Opening Hours</h2>
+            <ul class="hours-list">
+                <li><strong>Monday - Friday:</strong> 11:00 AM - 10:00 PM</li>
+                <li><strong>Saturday:</strong> 12:00 PM - 11:00 PM</li>
+                <li><strong>Sunday:</strong> 12:00 PM - 9:00 PM</li>
+            </ul>
+        </section>
+    </main>
+    <!-- Site footer with social links and back-to-top control -->
+    <footer class="footer">
+    <p>&copy; 2025 Odyssey Restaurant. All rights reserved.</p>
+    <div class="social" aria-label="Social links">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Twitter">Twitter/X</a>
+    </div>
+    </footer>
+    <button id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+    <!-- Small UX script: sticky header shadow + back-to-top visibility -->
+    <script>
+    (function(){
+      const btn = document.getElementById('backToTop');
+      const header = document.querySelector('header');
+      function onScroll(){
+        const y = window.scrollY || document.documentElement.scrollTop;
+        if (y > 300) btn.classList.add('show'); else btn.classList.remove('show');
+        if (header) { if (y > 10) header.classList.add('scrolled'); else header.classList.remove('scrolled'); }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    })();
+    </script>
+</body>
+</html>
+    
+

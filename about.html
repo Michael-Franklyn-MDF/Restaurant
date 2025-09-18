@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic metadata and SEO for the About page -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <meta name="description" content="Learn about Odyssey Restaurant: our story, values, and team crafting memorable dining experiences.">
+    <meta property="og:title" content="About Odyssey Restaurant">
+    <meta property="og:description" content="Our story, values, and team behind memorable dining experiences.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/og-about.svg">
+    <meta property="og:image:alt" content="Odyssey Restaurant about page banner">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About Odyssey Restaurant">
+    <meta name="twitter:description" content="Our story, values, and team behind memorable dining experiences.">
+    <meta name="twitter:image" content="images/dining area.jpeg">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23534B4F'/><circle cx='32' cy='32' r='20' fill='%23A3C1AD'/><circle cx='32' cy='32' r='10' fill='%23F5F5DC'/></svg>">
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <!-- Skip link improves keyboard navigation -->
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <!-- Shared site header and nav -->
+    <header>
+    <h1>Welcome to Odyssey Restaurant</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" aria-current="page">About Us</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Main content container for About copy -->
+    <main id="main-content" class="about-container">
+        <h1>About Odyssey Restaurant</h1>
+        <p>
+            Odyssey Restaurant is your destination for a culinary journey that celebrates flavor, freshness, and hospitality. Our team is passionate about crafting memorable dining experiences, blending local ingredients with global inspiration. Whether you're seeking a cozy meal or a festive gathering, Odyssey welcomes you with open arms and a menu designed to delight every palate.
+        </p>
+        <h2>Our Story</h2>
+        <p>
+            Founded in 2010, Odyssey Restaurant began as a small family-run eatery with a vision to bring people together through exceptional food and genuine hospitality. Over the years, we have grown into a beloved local destination, known for our creative dishes and warm atmosphere.
+        </p>
+        <h2>Our Values</h2>
+        <ul>
+            <li><strong>Freshness:</strong> We source the finest local ingredients to ensure every dish bursts with flavor.</li>
+            <li><strong>Creativity:</strong> Our chefs blend classic techniques with modern inspiration for a unique menu.</li>
+            <li><strong>Community:</strong> We believe in supporting our neighborhood and making every guest feel at home.</li>
+            <li><strong>Sustainability:</strong> We strive to minimize our environmental impact through responsible sourcing and practices.</li>
+        </ul>
+        <h2>Meet Our Chef</h2>
+        <p>
+            Chef Maria Lopez leads our kitchen with over 20 years of culinary experience. Her passion for food and dedication to excellence inspire our team to create memorable meals for every guest.
+        </p>
+        <h2>We Welcome You</h2>
+        <p>
+            Whether you’re joining us for a casual lunch, a romantic dinner, or a special celebration, Odyssey Restaurant is here to make your experience unforgettable. Thank you for being part of our story!
+        </p>
+    </main>
+    <footer class="footer">
+    <p>&copy; 2025 Odyssey Restaurant. All rights reserved.</p>
+    <div class="social" aria-label="Social links">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Twitter">Twitter/X</a>
+    </div>
+    </footer>
+    <button id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+    <script>
+    (function(){
+      const btn = document.getElementById('backToTop');
+      const header = document.querySelector('header');
+      function onScroll(){
+        const y = window.scrollY || document.documentElement.scrollTop;
+        if (y > 300) btn.classList.add('show'); else btn.classList.remove('show');
+        if (header) { if (y > 10) header.classList.add('scrolled'); else header.classList.remove('scrolled'); }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    })();
+    </script>
+</body>

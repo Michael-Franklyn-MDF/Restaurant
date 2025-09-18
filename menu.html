@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Menu page metadata and stylesheet -->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Odyssey Restaurant Menu</title>
+	<meta name="description" content="Explore the Odyssey Restaurant menu: salads, burgers, pasta, seafood, and desserts prepared with fresh ingredients.">
+	<meta property="og:title" content="Odyssey Restaurant Menu">
+	<meta property="og:description" content="Explore salads, burgers, pasta, seafood, and desserts made fresh.">
+	<meta property="og:type" content="website">
+	<meta property="og:image" content="images/og-menu.svg">
+	<meta property="og:image:alt" content="Odyssey Restaurant menu banner">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Odyssey Restaurant Menu">
+	<meta name="twitter:description" content="Explore salads, burgers, pasta, seafood, and desserts made fresh.">
+	<meta name="twitter:image" content="images/seafood.jpeg">
+	<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23534B4F'/><circle cx='32' cy='32' r='20' fill='%23A3C1AD'/><circle cx='32' cy='32' r='10' fill='%23F5F5DC'/></svg>">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<a href="#main-content" class="skip-link">Skip to content</a>
+	<header>
+	<h1>Welcome to Odyssey Restaurant</h1>
+		<nav>
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="about.html">About Us</a></li>
+				<li><a href="menu.html" aria-current="page">Menu</a></li>
+				<li><a href="contact.html">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+	<main id="main-content" class="container">
+	<h1 id="menu">Our Menu</h1>
+		<div class="filter-bar" role="toolbar" aria-label="Filter menu">
+			<button class="filter-btn" aria-pressed="true" data-filter="all">All</button>
+			<button class="filter-btn" aria-pressed="false" data-filter="salads">Salads</button>
+			<button class="filter-btn" aria-pressed="false" data-filter="mains">Mains</button>
+			<button class="filter-btn" aria-pressed="false" data-filter="desserts">Desserts</button>
+		</div>
+		<div class="menu-grid">
+			<div class="menu-item" data-category="salads">
+				<img src="/images/salad.jpeg" alt="Grilled Chicken Salad" class="menu-img" loading="lazy" width="220" height="160" decoding="async">
+				<h3>Grilled Chicken Salad <span class="price">$10</span></h3>
+				<p class="menu-desc">Mixed greens, grilled chicken, cherry tomatoes, light vinaigrette.</p>
+			</div>
+			<div class="menu-item" data-category="mains">
+				<img src="/images/burger.jpeg" alt="Classic Beef Burger" class="menu-img" loading="lazy" width="220" height="160" decoding="async">
+				<h3>Classic Beef Burger <span class="price">$12</span></h3>
+				<p class="menu-desc">Beef patty, cheddar, lettuce, tomato, house sauce, toasted bun.</p>
+			</div>
+			<div class="menu-item" data-category="mains">
+				<img src="/images/pasta.jpeg" alt="Vegetarian Pasta" class="menu-img" loading="lazy" width="220" height="160" decoding="async">
+				<h3>Vegetarian Pasta <span class="price">$9</span></h3>
+				<p class="menu-desc">Seasonal vegetables, garlic, olive oil, fresh herbs, parmesan.</p>
+			</div>
+			<div class="menu-item" data-category="mains">
+				<img src="/images/seafood.jpeg" alt="Seafood Platter" class="menu-img" loading="lazy" width="220" height="160" decoding="async">
+				<h3>Seafood Platter <span class="price">$15</span></h3>
+				<p class="menu-desc">Assorted seafood, lemon butter, fresh herbs, served with salad.</p>
+			</div>
+			<div class="menu-item" data-category="desserts">
+				<img src="/images/cake.jpeg" alt="Chocolate Lava Cake" class="menu-img" loading="lazy" width="220" height="160" decoding="async">
+				<h3>Chocolate Lava Cake <span class="price">$6</span></h3>
+				<p class="menu-desc">Warm chocolate cake with molten center, vanilla ice cream.</p>
+			</div>
+		</div>
+	</main>
+	<script>
+	(function(){
+	  const buttons = document.querySelectorAll('.filter-btn');
+	  const items = document.querySelectorAll('.menu-item');
+	  function setFilter(category){
+	    items.forEach(it => {
+	      const match = category === 'all' || it.getAttribute('data-category') === category;
+	      it.style.display = match ? '' : 'none';
+	    });
+	  }
+	  buttons.forEach(btn => {
+	    btn.addEventListener('click', () => {
+	      buttons.forEach(b => b.setAttribute('aria-pressed','false'));
+	      btn.setAttribute('aria-pressed','true');
+	      setFilter(btn.getAttribute('data-filter'));
+	    });
+	  });
+	})();
+	</script>
+	<button id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+	<script>
+	(function(){
+	  const btn = document.getElementById('backToTop');
+	  const header = document.querySelector('header');
+	  function onScroll(){
+	    const y = window.scrollY || document.documentElement.scrollTop;
+	    if (y > 300) btn.classList.add('show'); else btn.classList.remove('show');
+	    if (header) { if (y > 10) header.classList.add('scrolled'); else header.classList.remove('scrolled'); }
+	  }
+	  window.addEventListener('scroll', onScroll, { passive: true });
+	  btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+	})();
+	</script>
+	<footer class="footer">
+	<p>&copy; 2025 Odyssey Restaurant. All rights reserved.</p>
+	<div class="social" aria-label="Social links">
+		<a href="#" aria-label="Instagram">Instagram</a>
+		<a href="#" aria-label="Facebook">Facebook</a>
+		<a href="#" aria-label="Twitter">Twitter/X</a>
+	</div>
+	</footer>
+</body>
+</html>

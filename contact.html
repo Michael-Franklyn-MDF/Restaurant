@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Contact page metadata and stylesheet -->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Contact Odyssey Restaurant</title>
+	<meta name="description" content="Contact Odyssey Restaurant: send us a message or find our address, phone, and email.">
+	<meta property="og:title" content="Contact Odyssey Restaurant">
+	<meta property="og:description" content="Reach Odyssey Restaurant: message us or find our address and phone.">
+	<meta property="og:type" content="website">
+	<meta property="og:image" content="images/og-contact.svg">
+	<meta property="og:image:alt" content="Odyssey Restaurant contact banner">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Contact Odyssey Restaurant">
+	<meta name="twitter:description" content="Reach Odyssey Restaurant: message us or find our address and phone.">
+	<meta name="twitter:image" content="images/dining area.jpeg">
+	<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23534B4F'/><circle cx='32' cy='32' r='20' fill='%23A3C1AD'/><circle cx='32' cy='32' r='10' fill='%23F5F5DC'/></svg>">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<a href="#main-content" class="skip-link">Skip to content</a>
+	<header>
+		<h1>Welcome to Odyssey Restaurant</h1>
+		<nav>
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="about.html">About Us</a></li>
+				<li><a href="menu.html">Menu</a></li>
+				<li><a href="contact.html" aria-current="page">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+	<main id="main-content" class="container contact-container">
+		<h2>Contact Us</h2>
+		<form class="contact-form">
+			<label for="name">Name:</label><br>
+			<input type="text" id="name" name="name" required class="contact-input"><br>
+			<label for="email">Email:</label><br>
+			<input type="email" id="email" name="email" required class="contact-input"><br>
+			<label for="message">Message:</label><br>
+			<textarea id="message" name="message" rows="5" required class="contact-input"></textarea><br>
+			<button type="submit" class="contact-btn">Send Message</button>
+			<div id="form-message" class="form-message" role="status" aria-live="polite" hidden></div>
+		</form>
+		<script>
+		(function(){
+		  const form = document.querySelector('.contact-form');
+		  const name = document.getElementById('name');
+		  const email = document.getElementById('email');
+		  const message = document.getElementById('message');
+		  const statusEl = document.getElementById('form-message');
+		  function showMessage(text, ok){
+		    statusEl.hidden = false;
+		    statusEl.textContent = text;
+		    statusEl.className = 'form-message ' + (ok ? 'success' : 'error');
+		  }
+		  form.addEventListener('submit', function(e){
+		    e.preventDefault();
+		    if(!name.value.trim() || !email.validity.valid || !message.value.trim()){
+		      showMessage('Please fill in all fields with a valid email.', false);
+		      return;
+		    }
+		    showMessage('Thanks! Your message has been sent (demo).', true);
+		    form.reset();
+		  });
+		})();
+		</script>
+	<div class="contact-address">
+			<h3>Our Address</h3>
+			<p>123 Main Street, Cityville<br>Phone: (123) 456-7890<br>Email: info@odysseyrestaurant.com</p>
+		</div>
+	</main>
+	<footer class="footer">
+		<p>&copy; 2025 Odyssey Restaurant. All rights reserved.</p>
+		<div class="social" aria-label="Social links">
+			<a href="#" aria-label="Instagram">Instagram</a>
+			<a href="#" aria-label="Facebook">Facebook</a>
+			<a href="#" aria-label="Twitter">Twitter/X</a>
+		</div>
+	</footer>
+	<button id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+	<script>
+	(function(){
+	  const btn = document.getElementById('backToTop');
+	  const header = document.querySelector('header');
+	  function onScroll(){
+	    const y = window.scrollY || document.documentElement.scrollTop;
+	    if (y > 300) btn.classList.add('show'); else btn.classList.remove('show');
+	    if (header) { if (y > 10) header.classList.add('scrolled'); else header.classList.remove('scrolled'); }
+	  }
+	  window.addEventListener('scroll', onScroll, { passive: true });
+	  btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+	})();
+	</script>
+</body>
+</html>
